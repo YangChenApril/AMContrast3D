@@ -111,5 +111,13 @@ If you find this repository useful in your research, please consider giving a ci
   year={2024},
   organization={IEEE}
 }
+
+@article{chen2025ambiguity,
+  title={Ambiguity-aware point cloud segmentation by adaptive margin contrastive learning},
+  author={Chen, Yang and Duan, Yueqi and Sun, Haowen and Lu, Jiwen and Tan, Yap-Peng},
+  journal={IEEE Transactions on Multimedia},
+  year={2025},
+  publisher={IEEE}
+}
 ```
 
